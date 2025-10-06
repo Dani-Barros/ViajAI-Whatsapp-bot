@@ -1,2 +1,2 @@
-# ViajAI-Whatsapp-bot
+# Whatsapp-bot
 Integração WhatsApp com agente Stackspot
